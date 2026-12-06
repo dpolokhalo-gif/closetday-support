@@ -1,6 +1,6 @@
 # ClosetDay Privacy Policy
 
-Effective October 31, 2026.
+Updated December 6, 2026.
 
 Publisher: Dmytro Polokhalo. Contact: [dmytro@nycintel.app](mailto:dmytro@nycintel.app).
 
@@ -26,7 +26,7 @@ On iPhone and iPad, Apple handles purchases, restoration, payment details, and A
 
 ## Support
 
-In-app bug reports use Formspree to receive the message you explicitly enter, with a static ClosetDay support subject. This form does not attach photos, wardrobe records, device details, logs, or your email address. Formspree processes the submission and associated network information, including the submitting IP address, to deliver reports and protect the service against spam and abuse under its [privacy policy](https://formspree.io/legal/privacy-policy/). Reports are delivered to the publisher’s existing shared support inbox. The app displays whether a submission was accepted or could not be confirmed.
+In-app bug reports use Formspree to receive the message you explicitly enter, with a static ClosetDay support subject. Starting with ClosetDay 1.1.2 on iPhone and iPad, you can enter an optional email address so support can reply. Formspree receives the address only if you enter it and submit the report. We use it only to reply to your report. The form does not attach photos, wardrobe records, device details, or logs. Formspree processes the submission and associated network information, including the submitting IP address, to deliver reports and protect the service against spam and abuse under its [privacy policy](https://formspree.io/legal/privacy-policy/). Reports are delivered to the publisher’s existing shared support inbox. The app displays whether a submission was accepted or could not be confirmed.
 
 If you email support, we receive the email address, message, and any attachments you choose to provide. We use that information to answer your request and investigate the issue. Do not send sensitive information unnecessarily. You may request deletion of support correspondence by emailing us, subject to any records we must retain by law. Public GitHub issues are visible to other people; use email for private questions.
 
